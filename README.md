@@ -5,7 +5,7 @@ Installation:
 
 Run FastAPI server:
 - Terminal 1: 
-    `server:app --reload --port 5000`
+    `uvicorn server:app --reload --port 5000`
 
 Test webhooks:
 - Terminal 2: 
